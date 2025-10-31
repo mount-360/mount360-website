@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mount360 Creative House - Full-Service Consultancy</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- External custom styles -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="antialiased text-gray-800">
+
+<!-- Navbar -->
+<header class="bg-white shadow-md sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+        <a href="index.html" class="flex items-center space-x-2">
+            <img src="WhatsApp Image 2025-10-28 at 4.03.55 PM.jpeg" alt="Mount360 Creative House Logo"
+                 class="h-10 w-auto rounded-md"
+                 onerror="this.onerror=null; this.src='https://placehold.co/40x40/101D38/00C9B1?text=M360'">
+            <span class="text-xl font-extrabold text-primary hidden sm:block">Mount360</span>
+        </a>
+
+        <nav class="hidden md:flex space-x-8 font-medium">
+            <a href="index.html" class="text-primary hover:text-accent transition duration-300">Home</a>
+            <a href="services.html" class="text-primary hover:text-accent transition duration-300">Services</a>
+            <a href="portfolio.html" class="text-primary hover:text-accent transition duration-300">Portfolio</a>
+            <a href="about.html" class="text-primary hover:text-accent transition duration-300">About Us</a>
+            <a href="contact.html" class="text-primary hover:text-accent transition duration-300">Contact</a>
+            <a href="blog.html" class="text-primary hover:text-accent transition duration-300">Blog</a>
+        </nav>
+
+        <button id="mobile-menu-button" class="md:hidden text-primary focus:outline-none">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+                 stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu">
+                <line x1="4" x2="20" y1="12" y2="12" />
+                <line x1="4" x2="20" y1="6" y2="6" />
+                <line x1="4" x2="20" y1="18" y2="18" />
+            </svg>
+        </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg pb-4">
+        <a href="index.html" class="block px-4 py-2 text-primary hover:bg-gray-100">Home</a>
+        <a href="services.html" class="block px-4 py-2 text-primary hover:bg-gray-100">Services</a>
+        <a href="portfolio.html" class="block px-4 py-2 text-primary hover:bg-gray-100">Portfolio</a>
+        <a href="about.html" class="block px-4 py-2 text-primary hover:bg-gray-100">About Us</a>
+        <a href="contact.html" class="block px-4 py-2 text-primary hover:bg-gray-100">Contact</a>
+        <a href="blog.html" class="block px-4 py-2 text-primary hover:bg-gray-100">Blog</a>
+    </div>
+</header>
+
+<!-- Hero Section -->
+<section class="relative section-padding min-h-[60vh] md:min-h-[70vh] flex items-center">
+    <div class="absolute inset-0">
+        <img src="IMG-20251024-WA0036.jpg" alt="Mount360 Hero Background" class="w-full h-full object-cover">
+         <div class="absolute inset-0 bg-gradient-to-br from-blue-800/60 via-purple-700/40 to-pink-800/50 mix-blend-multiply"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
+        <h1 class="text-4xl sm:text-5xl lg:text-7xl font-extrabold leading-tight mb-4">
+            Elevate Your Vision. Define Your Future.
+        </h1>
+        <p class="text-lg sm:text-xl lg:text-2xl mb-8 font-light max-w-3xl mx-auto">
+            Mount360 Creative House: Your Full-Service Consultancy for Innovation, Strategy, and Growth.
+        </p>
+        <a href="services.html"
+           class="inline-block px-8 py-3 bg-accent text-primary font-bold rounded-lg shadow-xl hover:bg-opacity-90 transition duration-300 transform hover:scale-105">
+            Explore Our Services
+        </a>
+
+        <!-- Quick Access Tabs (Responsive Horizontal with icons) -->
+        <div class="mt-6 flex flex-wrap justify-center gap-4">
+            <a href="services.html" class="flex items-center px-4 py-2 bg-accent text-primary rounded-lg shadow-lg hover:bg-primary hover:text-white transition duration-300 group">
+                <svg data-lucide="settings" class="w-5 h-5 mr-2 transition-colors duration-300 group-hover:text-white"></svg>
+                <span class="font-semibold">Services</span>
+            </a>
+            <a href="portfolio.html" class="flex items-center px-4 py-2 bg-accent text-primary rounded-lg shadow-lg hover:bg-primary hover:text-white transition duration-300 group">
+                <svg data-lucide="image" class="w-5 h-5 mr-2 transition-colors duration-300 group-hover:text-white"></svg>
+                <span class="font-semibold">Portfolio</span>
+            </a>
+            <a href="about.html" class="flex items-center px-4 py-2 bg-accent text-primary rounded-lg shadow-lg hover:bg-primary hover:text-white transition duration-300 group">
+                <svg data-lucide="users" class="w-5 h-5 mr-2 transition-colors duration-300 group-hover:text-white"></svg>
+                <span class="font-semibold">About Us</span>
+            </a>
+            <a href="contact.html" class="flex items-center px-4 py-2 bg-accent text-primary rounded-lg shadow-lg hover:bg-primary hover:text-white transition duration-300 group">
+                <svg data-lucide="mail" class="w-5 h-5 mr-2 transition-colors duration-300 group-hover:text-white"></svg>
+                <span class="font-semibold">Contact</span>
+            </a>
+            <a href="blog.html" class="flex items-center px-4 py-2 bg-accent text-primary rounded-lg shadow-lg hover:bg-primary hover:text-white transition duration-300 group">
+                <svg data-lucide="file-text" class="w-5 h-5 mr-2 transition-colors duration-300 group-hover:text-white"></svg>
+                <span class="font-semibold">Blog</span>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Services Preview -->
+<section class="section-padding bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold text-primary mb-8">Our Core Services</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Service Card 1 -->
+            <div class="p-6 border border-gray-200 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                <div class="text-accent mb-4 mx-auto w-12 h-12 flex items-center justify-center rounded-full bg-primary/10">
+                    <svg data-lucide="compass" class="w-6 h-6"></svg>
+                </div>
+                <h3 class="text-xl font-bold text-primary mb-2">Strategy & Consulting</h3>
+                <p class="text-gray-600 text-sm">
+                    Crafting scalable roadmaps, market analysis, and business strategies for sustainable growth.
+                </p>
+            </div>
+            <!-- Service Card 2 -->
+            <div class="p-6 border border-gray-200 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                <div class="text-accent mb-4 mx-auto w-12 h-12 flex items-center justify-center rounded-full bg-primary/10">
+                    <svg data-lucide="palette" class="w-6 h-6"></svg>
+                </div>
+                <h3 class="text-xl font-bold text-primary mb-2">Branding & Design</h3>
+                <p class="text-gray-600 text-sm">
+                    Forging powerful brand identities and visual assets that resonate with your audience.
+                </p>
+            </div>
+            <!-- Service Card 3 -->
+            <div class="p-6 border border-gray-200 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                <div class="text-accent mb-4 mx-auto w-12 h-12 flex items-center justify-center rounded-full bg-primary/10">
+                    <svg data-lucide="code" class="w-6 h-6"></svg>
+                </div>
+                <h3 class="text-xl font-bold text-primary mb-2">Digital Solutions</h3>
+                <p class="text-gray-600 text-sm">
+                    Developing modern, responsive websites, apps, and backend infrastructure.
+                </p>
+            </div>
+            <!-- Service Card 4 -->
+            <div class="p-6 border border-gray-200 rounded-xl shadow-lg hover:shadow-2xl transition duration-300 transform hover:-translate-y-1">
+                <div class="text-accent mb-4 mx-auto w-12 h-12 flex items-center justify-center rounded-full bg-primary/10">
+                    <svg data-lucide="megaphone" class="w-6 h-6"></svg>
+                </div>
+                <h3 class="text-xl font-bold text-primary mb-2">Marketing & Outreach</h3>
+                <p class="text-gray-600 text-sm">
+                    Executing data-driven campaigns, SEO, content strategy, and public relations.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Portfolio Highlights (with icons) -->
+<section class="section-padding bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold text-primary mb-8">Portfolio Highlights</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Portfolio 1 -->
+            <div class="border rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition transform hover:-translate-y-1">
+                <img src="ux-indonesia-pqzRfBhd9r0-unsplash.jpg" alt="Project Alpha" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <div class="flex items-center justify-center mb-3">
+                        <svg data-lucide="award" class="w-6 h-6 text-accent mr-2"></svg>
+                        <h3 class="text-xl font-bold mb-2 inline">Project Alpha</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm">Branding and digital transformation for a startup.</p>
+                </div>
+            </div>
+            <!-- Portfolio 2 -->
+            <div class="border rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition transform hover:-translate-y-1">
+                <img src="louise-viallesoubranne-5EhN4wbfvBc-unsplash.jpg" alt="Project Beta" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <div class="flex items-center justify-center mb-3">
+                        <svg data-lucide="bar-chart-2" class="w-6 h-6 text-accent mr-2"></svg>
+                        <h3 class="text-xl font-bold mb-2 inline">Project Beta</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm">Comprehensive marketing strategy for an enterprise.</p>
+                </div>
+            </div>
+            <!-- Portfolio 3 -->
+            <div class="border rounded-xl overflow-hidden shadow-lg hover:shadow-2xl transition transform hover:-translate-y-1">
+                <img src="annie-spratt-QckxruozjRg-unsplash.jpg" alt="Project Gamma" class="w-full h-48 object-cover">
+                <div class="p-6">
+                    <div class="flex items-center justify-center mb-3">
+                        <svg data-lucide="monitor" class="w-6 h-6 text-accent mr-2"></svg>
+                        <h3 class="text-xl font-bold mb-2 inline">Project Gamma</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm">Website and app development for a tech innovator.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Us Preview moved below Portfolio -->
+<section class="section-padding bg-gray-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Where Ideas Ascend</h2>
+        <p class="text-gray-600 text-lg max-w-3xl mx-auto">
+            We are architects of innovation dedicated to forging market-leading strategies. Partner with us to achieve sustainable success and scale new heights. For More information click on the tab below, our 24-hour assistanceis standing by to assit you.
+        </p>
+        <a href="about.html"
+           class="inline-block mt-6 px-8 py-3 bg-accent text-primary font-bold rounded-lg shadow-xl hover:bg-opacity-90 transition duration-300 transform hover:scale-105">
+            Learn More About Us
+        </a>
+    </div>
+</section>
+
+<!-- NEW: Footer replaced per your request (only footer changed) -->
+<footer class="bg-primary text-white py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8 text-center md:text-left">
+
+        <!-- Logo & Tagline -->
+        <div>
+            <img src="WhatsApp Image 2025-10-28 at 4.03.55 PM.jpeg" alt="Mount360 Creative House Logo"
+                 class="h-12 w-auto mx-auto md:mx-0 rounded-md mb-4">
+            <h3 class="text-xl font-bold mb-2">Mount360 Creative House</h3>
+            <p class="text-gray-200 text-sm">Elevating businesses through strategic design and innovative consulting.</p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+            <h4 class="font-semibold text-lg mb-3">Quick Links</h4>
+            <ul class="space-y-2 text-gray-200 text-sm">
+                <li><a href="about.html" class="hover:text-accent transition">About Us</a></li>
+                <li><a href="services.html" class="hover:text-accent transition">Services</a></li>
+                <li><a href="portfolio.html" class="hover:text-accent transition">Portfolio</a></li>
+            </ul>
+        </div>
+
+        <!-- Legal -->
+        <div>
+            <h4 class="font-semibold text-lg mb-3">Legal</h4>
+            <ul class="space-y-2 text-gray-200 text-sm">
+                <li><a href="#" class="hover:text-accent transition">Privacy Policy</a></li>
+                <li><a href="#" class="hover:text-accent transition">Terms of Service</a></li>
+            </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+            <h4 class="font-semibold text-lg mb-3">Contact</h4>
+            <p class="text-gray-200 text-sm">📍 Moonstar complex, Room 09</p>
+            <p class="text-gray-200 text-sm mt-2">📧 mount360@gmail.com</p>
+            <p class="text-gray-200 text-sm mt-2">📞 +266 2232 3239</p>
+        </div>
+    </div>
+
+    <div class="border-t border-white/20 mt-8 pt-4 text-center text-gray-300 text-sm">
+        © 2025 Mount360 Creative House. All rights reserved.
+    </div>
+</footer>
+
+<script>
+    lucide.createIcons();
+
+    const menuButton = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuButton.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+    });
+
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

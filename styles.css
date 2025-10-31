@@ -1,0 +1,72 @@
+/* styles.css
+   Put this file next to index.html (same folder).
+*/
+
+/* Custom font import */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+:root {
+    --color-primary: #101D38; /* Dark Navy */
+    --color-accent: #00C9B1;  /* Bright Teal */
+}
+
+/* Base */
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f8fafc; /* Light Gray Background */
+}
+
+/* Helpers using CSS vars so markup can use intuitive classes */
+.bg-primary { background-color: var(--color-primary); }
+.text-primary { color: var(--color-primary); }
+.text-accent { color: var(--color-accent); }
+.bg-accent { background-color: var(--color-accent); }
+.border-accent { border-color: var(--color-accent); }
+
+/* Keep a hover helper (if needed in plain CSS use) */
+.hover\:bg-accent:hover { background-color: var(--color-accent); }
+
+/* Hero background with dark gradient overlay */
+.hero-bg {
+    background:
+        linear-gradient(rgba(16, 29, 56, 0.85), rgba(16, 29, 56, 0.85)),
+        url('IMG-20251024-WA0036.jpg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* Responsive padding and margin to avoid Cumulative Layout Shift (CLS) */
+.section-padding {
+    padding: 4rem 1rem;
+}
+
+@media (min-width: 640px) {
+    .section-padding {
+        padding: 6rem 2rem;
+    }
+}
+
+/* small utility to improve button text contrast if needed */
+.btn-primary {
+    color: var(--color-primary);
+    background: var(--color-accent);
+}
+
+/* ensure focus ring uses accent color where native classes are used */
+:focus {
+    outline: 2px solid rgba(0,0,0,0);
+    outline-offset: 2px;
+}
+
+.focus\:ring-accent:focus {
+    box-shadow: 0 0 0 3px rgba(0,201,177,0.18);
+    border-color: var(--color-accent);
+}
+
+/* small accessibility tweak for focus-visible (keyboard users) */
+:focus-visible {
+    outline: 3px solid rgba(0,201,177,0.22);
+}
+
+/* Any other small stylistic helpers can be appended here */
